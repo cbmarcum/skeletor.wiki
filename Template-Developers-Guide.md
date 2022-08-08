@@ -1,3 +1,8 @@
+## Credits
+This guide was copied from the original Lazybones [Template Developers Guide](https://github.com/pledbrook/lazybones/wiki/Template-developers-guide) by Peter Ledbrook and updated for this Skeletor fork of that project.
+
+## Introduction
+
 Lazybones alone is just a tool that doesn't do much. It needs a solid selection of template packages to make it a compelling solution for developers' day-to-day needs. That's why we try to make it as easy as possible to develop and publish templates. This guide explains how to go about both steps.
 
 ## Getting started
