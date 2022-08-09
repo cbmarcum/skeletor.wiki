@@ -3,7 +3,7 @@ This guide was copied from the original Lazybones [Template Developers Guide](ht
 
 ## Introduction
 
-Lazybones alone is just a tool that doesn't do much. It needs a solid selection of template packages to make it a compelling solution for developers' day-to-day needs. That's why we try to make it as easy as possible to develop and publish templates. This guide explains how to go about both steps.
+Skeletor alone is just a tool that doesn't do much. It needs a solid selection of template packages to make it a compelling solution for developers' day-to-day needs. That's why we try to make it as easy as possible to develop and publish templates. This guide explains how to go about both steps.
 
 ## Getting started
 
@@ -12,11 +12,11 @@ The first thing you want to do is set up a build for your templates, because cre
 1. Create the directory structure and files for the template
 2. Add VERSION and README files
 3. Package the template structure into a zip, filtering out `.retain` and `VERSION` files
-4. Publish the zip file to a repository (only Bintray supported at the moment)
+4. Publish the zip file to a repository by creating a manifest file and adding the zip files to a file or http(s) URL.
 
 Fortunately this is dead easy because you can use Lazybones to set a project up for you! Simply run
 
-    lazybones create lazybones-project my-lzb-templates
+    skeletor create lazybones-project my-lzb-templates
 
 and you'll get a simple [Gradle](http://www.gradle.org) build file with a directory into which you put your templates. The next step is to create the template.
 
