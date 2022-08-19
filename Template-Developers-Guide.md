@@ -20,7 +20,7 @@ Fortunately this is dead easy because you can use Skeletor to set a project up f
 
 and you'll get a simple [Gradle](http://www.gradle.org) build file with a directory into which you put your templates. The next step is to create the template.
 
-### Creating a template
+### Creating a Template
 
 Lazybones templates are simple zip files containing a directory structure and a bunch of files. How you create that zip file is up to you, but we're going to use the build that was created for us. It handles both the packaging and publishing of templates, so we don't have to worry about the details.
 
@@ -28,6 +28,7 @@ So let's create a new template Java project with just a Gradle build file and so
 
 * *README.md* - a text file that contains information about the template
 * *VERSION* - a text file containing the current version number of the template
+* *DESCRIPTION* - a text file containing the description of the template
 * *build.gradle* - the build file for building this new project
 * *src/main/java/.retain*
 * *src/main/resources/.retain*
@@ -56,6 +57,12 @@ The `VERSION` file is required by the build, because that's how the build knows 
 
 No quotes. No markup. Just the version text. Note that the build excludes this file from the template zip as the version is included in the zip file's name.
 
+The `DESCRIPTION` file is required by the publishing for the description shown during the `skeletor list` command. Just put a description string into the file:
+
+    A simple Java application template
+
+As with the VERSION file, no quotes or markup, just text.
+
 Finally, `README.md` contains some information about the template. Remember that this is displayed immediately after a new project is created from the template, so it should offer some guidance on what the template provides and what steps to take next with the new project. Add this to the file:
 
     Simple Java project template
@@ -76,7 +83,7 @@ Although the README is not required, you really should include one. It doesn't h
 
 We could simply leave the template as it is, but wouldn't it be great if the user could set the group ID and version for the project at creation time? That would mean parameterising the group and version in the build file. Not a problem: we can add a post-install script.
 
-### Creating a post-install script
+### Creating a Post-install Script
 
 Post-install scripts are executed immediately after a template is unpacked into the new project directory and just before the README is displayed. They are straight Groovy scripts with access to just the core Groovy classes, plus Groovy's `SimpleTemplateEngine` and [Apache Commons IO](http://commons.apache.org/proper/commons-io/) (for making file manipulation easier).
 
@@ -209,7 +216,7 @@ Before you can successfully publish to Bintray, you of course have to have an ac
 
 to make it available to all and sundry! Don't forget to go to the Bintray UI in order to finalise the publication. You can also send an inclusion request for your package to `pledbrook/lazybones-templates`. If accepted, your template will automatically appear in the `lazybones list` command.
 
-### Fine-tuning the packaging
+### Fine-tuning the Packaging
 
 (Since version 1.2 of the Gradle plugin)
 
