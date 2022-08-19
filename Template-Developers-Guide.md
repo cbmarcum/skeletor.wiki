@@ -10,11 +10,11 @@ Skeletor alone is just a tool that doesn't do much. It needs a solid selection o
 The first thing you want to do is set up a build for your templates, because creating and publishing a template involves several steps:
 
 1. Create the directory structure and files for the template
-2. Add VERSION and README files
-3. Package the template structure into a zip, filtering out `.retain` and `VERSION` files
-4. Publish the zip file to a repository by creating a manifest file and adding the zip files to a file or http(s) URL.
+2. Add VERSION, DESCRIPTION, and README files
+3. Package the template structure into a zip, filtering out `.retain`, `VERSION`, and `DESCRIPTION` files
+4. Publish the zip file to a repository by copying the manifest file and zip files to a file or http(s) URL.
 
-Fortunately this is dead easy because you can use Lazybones to set a project up for you! Simply run
+Fortunately this is dead easy because you can use Skeletor to set a project up for you! Simply run
 
     skeletor create lazybones-project my-lzb-templates
 
